@@ -1,0 +1,21 @@
+{
+  "name": "url2qrcode-skill",
+  "version": "1.0.0",
+  "description": "Generate QR codes from URLs - A Clawdbot Skill",
+  "main": "scripts/generate.js",
+  "scripts": {
+    "generate": "node scripts/generate.js"
+  },
+  "keywords": [
+    "qrcode",
+    "url",
+    "generator",
+    "clawdbot",
+    "skill"
+  ],
+  "author": "YanChen0819",
+  "license": "MIT",
+  "dependencies": {
+    "qrcode": "^1.5.3"
+  }
+}
